@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>p10_grid</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 12px;
+        }
+
+        h1,
+        h2,
+        p {
+            font-size: 1em;
+            font-weight: normal;
+        }
+
+        #container_grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(9, 1fr);
+            gap: 1em;
+            width: 82%;
+            min-height: 100vh;
+            margin: auto;
+        }
+
+        header {
+            grid-column: 2/3;
+            grid-row: 1/2;
+        }
+
+        .col1 {
+            grid-column: 1/2;
+            grid-row: 6/7;
+        }
+
+        #img1 {
+            grid-column: 2/4;
+            grid-row: 2/5;
+        }
+
+        #img2 {
+            grid-column: 4/5;
+            grid-row: 3/5;
+        }
+
+        #img3 {
+            grid-column: 1/2;
+            grid-row: 5/6;
+        }
+
+        #img4 {
+            grid-column: 2/3;
+            grid-row: 5/7;
+        }
+
+        .col2 {
+            grid-column: 3/4;
+            grid-row: 5/7;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        footer {
+            grid-column: 3/5;
+            grid-row: 7/8;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container_grid">
+
+        <header>
+            <h1>Lorem ipsum dolor sit amet consectetur. Amet fusce orci quam volutpat.</h1>
+        </header>
+
+        <div class="col1">
+            <p>Lorem ipsum dolor sit amet consectetur. Non sed parturient interdum porttitor eget lorem. Donec eu
+                aliquet
+                erat aliquam mi integer ipsum. Tincidunt urna id lacus tristique sed nulla pellentesque faucibus. Felis
+                sed
+                facilisis
+                nisi a volutpat turpis condimentum. Eu et sed nunc id rhoncus. Non mus feugiat auctor nibh. Arcu felis
+                amet
+                sit semper
+                egestas pellentesque neque congue vitae. Vel id cursus odio lacus viverra enim justo. Libero molestie et
+                enim urna
+                risussagittis. Nullam augue</p>
+        </div>
+
+        <div id="img1">
+            <img src="img/Rectangle 1.png" alt="">
+        </div>
+
+        <div id="img2">
+            <img src="img/Rectangle 2.png" alt="">
+        </div>
+
+        <div id="img3">
+            <img src="img/Rectangle 3.png" alt="">
+        </div>
+
+        <div id="img4">
+            <img src="img/Rectangle 4.png" alt="">
+        </div>
+
+        <div class="col2">
+            <p>Lorem ipsum dolor sit amet consectetur. Non sed parturient interdum porttitor eget lorem. Donec eu
+                aliquet
+                erat aliquam
+                mi integer ipsum. Tincidunt urna id lacus tristique sed nulla pellentesque faucibus. Felis sed facilisis
+                nisi a volutpat
+                turpis condimentum. Eu et sed nunc id rhoncus. Non mus feugiat auctor nibh. Arcu felis amet sit semper
+                egestas
+                pellentesque neque congue vitae. Vel id cursus odio lacus viverra enim justo. Libero molestie et enim
+                urna
+                risus
+                sagittis. Nullam augue dictumst sit tristique. Velit urna ipsum hendrerit morbi aliquam cursus faucibus
+                phasellus id.
+                Dignissim condimentum massa mi ornare.</p>
+
+            <p>Proin ac amet vestibulum velit fringilla a vel purus elit. Sem quis mattis convallis gravida eu. Proin
+                semper
+                cursus est
+                tincidunt. Sagittis blandit convallis rutrum lacus purus et morbi sagittis ullamcorper. Sed consequat
+                morbi
+                sed nibh
+                libero mauris massa. Augue ut dui ullamcorper fames velit interdum nunc dui ut. Aliquet et porta diam
+                porttitor tellus
+                in leo nisl mauris. Diam luctus egestas congue metus. Facilisis nec eget leo interdum ultrices sed lorem
+                lacus. In mi
+                sed egestas cursus mauris vitae velit massa consectetur. Id accumsan diam lectus vitae cursus ultrices
+                aliquet commodo
+                at. Fermentum eu id non pulvinar tristique et eget. Amet ultricies scelerisque pellentesque risus nunc
+                senectus a sapien
+                euismod.</p>
+
+            <p>Viverra adipiscing aliquet sed amet. Sed nunc libero et pellentesque nisi nisl fermentum tellus ut.
+                Feugiat
+                donec dictum
+                accumsan magna magna leo orci et eget.orbi dui lorem in adipiscing nullam neque. Lacus ut nulla erat ac.
+                Diam nulla .</p>
+        </div>
+
+        <footer>
+            <p>Lorem ipsum dolor sit amet consectetur. Amet fusce orci quam volutpat.</p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
